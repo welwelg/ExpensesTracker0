@@ -1,3 +1,5 @@
+![Alt](https://repobeats.axiom.co/api/embed/bc66a8de375d6d203b20a2f1bd9b13db21b47eaa.svg "Repobeats analytics image")
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
