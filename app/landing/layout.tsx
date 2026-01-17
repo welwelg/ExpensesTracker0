@@ -10,7 +10,7 @@ export default function MarketingLayout({
   return (
     <div className="flex min-h-screen flex-col">
       {/* HEADER / NAVBAR */}
-      <header className="sticky top-0 z-40 w-full border-b bg-background/95 backdrop-blur supports-backdrop-filter:bg-background/60">
+      <header className="sticky top-0 z-40 w-full bg-background/95 backdrop-blur supports-backdrop-filter:bg-background/60">
         <div className="container flex h-16 items-center justify-between py-4">
           {/* Logo Section */}
           <div className="flex gap-2 items-center font-bold text-xl">
